@@ -7,6 +7,8 @@ Welcome to the ab-mufredat wiki!
 * Disk Islemleri (bicimlendirme, fdisk, lvm vs.)
 * Masaustu Ortamlari & Masaustu Yoneticileri
 * Izinler (chmod, chown)
+* Standart {Girdi,Cikti,Hata} sistemi yonetilmesi & Yonlendirilmesi
+* Cevre Degiskenleri
 * Kabuk programlama
 * Cok kullanilan komutlar
 * Dagitim Kurulumu
