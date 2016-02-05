@@ -12,7 +12,7 @@ Asagidaki unitelerin her biri birbirinden bagimsiz olarak islenebilmeli. Ilgili 
 * Standart {Girdi,Cikti,Hata} sistemi yonetilmesi & Yonlendirilmesi
 * Cevre Degiskenleri
 * Kabuk programlama
-* Cok kullanilan komutlar (cat, touch, ls, wc, pwd, (h)top, find, ps, cd, mkdir, rm)
+* Cok kullanilan komutlar (cat, touch, ls, wc, pwd, (h)top, find, ps, cd, mkdir, rm, file, df, du, stat)
 * Metin Editorleri (vi(m), nano, gedit,..)
 * Metin isleme (grep, sed, awk, cut, tr, sort, split) (burada belki regex'te anlatilabilir seviyeye gore)
 * Ag Erisimi.
@@ -25,3 +25,4 @@ Asagidaki unitelerin her biri birbirinden bagimsiz olarak islenebilmeli. Ilgili 
 * Kaynak Koddan uygulama derleme
 * Masaustu Araclar (Son kullanicinin ihtiyaclarini karsilayacak uygulamalarin anlatimlari)
 * Zamanlanmis gorevler, Acilista baslatilan gorevler
+* Arsivleme & Arsivden cikarma
