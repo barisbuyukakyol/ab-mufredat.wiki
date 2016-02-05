@@ -1,6 +1,7 @@
 Welcome to the ab-mufredat wiki!
 
 ## Uniteler (Aklima gelenler, bunlar alt unitelere de bolunebilir)
+* Gnu / Linux Nedir? (Tarihcesi, felsefesi, iyi yanlari, kotu yanlari. Sunum)
 * Acilis sistemi
 * Kullanici yonetimi
 * Disk Islemleri (bicimlendirme, fdisk, lvm vs.)
