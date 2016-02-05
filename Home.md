@@ -13,3 +13,4 @@ Welcome to the ab-mufredat wiki!
 * Yardim alma (man, info, which, --help)
 * Paket Yoneticileri
 * Kaynak Koddan uygulama derleme
+* Masaustu Araclar (Son kullanicinin ihtiyaclarini karsilayacak uygulamalarin anlatimlari)
